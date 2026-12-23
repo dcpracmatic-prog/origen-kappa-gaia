@@ -1,0 +1,53 @@
+franja 0 31595 47bc3f1994e6
+franja 30 33084 d55318a74fb5
+franja 60 34791 45847530bdc9
+franja 90 33554 f60a2ec550a0
+franja 120 32676 d43bd7fb85e6
+franja 150 31644 82ef264e3688
+franja 180 33027 5a9487ae4a69
+franja 210 34040 b91dca4d45e3
+franja 240 36157 07bbe4eafa3e
+franja 270 35659 69d0848f051e
+reintento 0 HTTP Error 503: 503
+franja 300 34670 94fa77f61ea7
+reintento 0 HTTP Error 503: 503
+franja 330 33158 de48d3e9bd6d
+estrellas 388224 pares 7920
+{
+  "exceso": {
+    "N_ctrl": 4784,
+    "N_test": 651,
+    "base": 0.5959388452008827,
+    "exceso": 0.15968802207474697,
+    "ic95": [
+      0.08879362565090967,
+      0.22432673284193239
+    ]
+  },
+  "fraccion_azar_por_bin": [
+    0.00205761316872428,
+    0.0007163323782234957,
+    0.0,
+    0.00030339805825242716,
+    0.0
+  ],
+  "ajuste": {
+    "newton": {
+      "f_triples": 0.28,
+      "delta_lnL": -76.08799180924325
+    },
+    "origen_omega": {
+      "f_triples": 0.26,
+      "delta_lnL": -18.415112375423632
+    },
+    "kappa_g": {
+      "f_triples": 0.25,
+      "delta_lnL": -3.9382807894944563
+    },
+    "RAR": {
+      "f_triples": 0.245,
+      "delta_lnL": 0.0
+    }
+  }
+}
+recuperacion: {'newton': 'newton', 'origen_omega': 'origen_omega', 'kappa_g': 'kappa_g', 'RAR': 'RAR'}

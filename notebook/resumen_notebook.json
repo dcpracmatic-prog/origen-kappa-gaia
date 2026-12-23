@@ -1,0 +1,69 @@
+{
+  "autor": "Arturo Salvador Balderas Hernández",
+  "orcid": "0009-0002-9090-8778",
+  "sparc": {
+    "fgas>=0.5": {
+      "N_galaxias": 84,
+      "n_puntos": 571,
+      "a_asym": 1.0348845288309397e-10,
+      "ic95": [
+        8.453694482027559e-11,
+        1.3034260548111677e-10
+      ]
+    },
+    "fgas>=0.5, Q<=2, Inc>=40": {
+      "N_galaxias": 62,
+      "n_puntos": 474,
+      "a_asym": 1.0518316604324466e-10,
+      "ic95": [
+        8.311148185766882e-11,
+        1.3459077509125708e-10
+      ]
+    }
+  },
+  "gaia": {
+    "estrellas": 388224,
+    "pares": 7920,
+    "exceso": {
+      "N_ctrl": 4784,
+      "N_test": 651,
+      "base": 0.5959388452008827,
+      "exceso": 0.15968802207474697,
+      "ic95": [
+        0.09235812434568053,
+        0.23176886018916285
+      ]
+    },
+    "fraccion_azar_por_bin": [
+      0.00205761316872428,
+      0.0007163323782234957,
+      0.0,
+      0.00030339805825242716,
+      0.0
+    ],
+    "ajuste": {
+      "newton": {
+        "f_triples": 0.28,
+        "delta_lnL": -79.44034079910853
+      },
+      "origen_omega": {
+        "f_triples": 0.26,
+        "delta_lnL": -16.697012119955616
+      },
+      "kappa_g": {
+        "f_triples": 0.25,
+        "delta_lnL": -3.1364445009676274
+      },
+      "RAR": {
+        "f_triples": 0.245,
+        "delta_lnL": 0.0
+      }
+    },
+    "recuperacion": {
+      "newton": "newton",
+      "origen_omega": "origen_omega",
+      "kappa_g": "RAR",
+      "RAR": "RAR"
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "autor": "Arturo Salvador Balderas Hernández",
+  "orcid": "0009-0002-9090-8778",
+  "conteo": {
+    "estrellas": 400667,
+    "pares": 13508,
+    "triples_resueltas_fuera": 786,
+    "rv_ambas": 6125
+  },
+  "controles": {
+    "sig_v2d_vN_menor_0.10": "+16.2% [+8.5%, +23.0%]",
+    "sig_v2d_vN_menor_0.05": "+11.2% IC95 roza cero",
+    "dRV_menor_2": "+17.8% [+9.6%, +28.2%]",
+    "cuadruple_interseccion_N": 159,
+    "cuadruple": "+11.4% IC95 roza cero",
+    "distancia_plana": "~19-20% d<80/80-120/120-150 pc"
+  },
+  "placebo": {
+    "ddec_0.5": "~1.9% bruto j<=i, ~3.8% sin restriccion",
+    "ddec_1.0": "~0.1% bruto j<=i, ~0.2% sin restriccion"
+  },
+  "nota_potencia": "Ampliar d<200 pc / G<18 para >5 sigma en corte maximo",
+  "sparc_a_asym": 1.052e-10,
+  "bines_10": [
+    {
+      "log_gN_centro": -10.66,
+      "N": 166,
+      "vtilde_mediana": 0.792,
+      "ic95_aprox": 0.053243926063454426
+    },
+    {
+      "log_gN_centro": -10.38,
+      "N": 211,
+      "vtilde_mediana": 0.708,
+      "ic95_aprox": 0.04722618761035587
+    },
+    {
+      "log_gN_centro": -10.1,
+      "N": 279,
+      "vtilde_mediana": 0.664,
+      "ic95_aprox": 0.041069745730122516
+    },
+    {
+      "log_gN_centro": -9.82,
+      "N": 363,
+      "vtilde_mediana": 0.663,
+      "ic95_aprox": 0.03600566224218939
+    },
+    {
+      "log_gN_centro": -9.540000000000001,
+      "N": 419,
+      "vtilde_mediana": 0.669,
+      "ic95_aprox": 0.03351329305597776
+    },
+    {
+      "log_gN_centro": -9.26,
+      "N": 488,
+      "vtilde_mediana": 0.639,
+      "ic95_aprox": 0.03105376089258385
+    },
+    {
+      "log_gN_centro": -8.98,
+      "N": 626,
+      "vtilde_mediana": 0.613,
+      "ic95_aprox": 0.0274180743073259
+    },
+    {
+      "log_gN_centro": -8.700000000000001,
+      "N": 702,
+      "vtilde_mediana": 0.608,
+      "ic95_aprox": 0.025891401514106422
+    },
+    {
+      "log_gN_centro": -8.42,
+      "N": 837,
+      "vtilde_mediana": 0.611,
+      "ic95_aprox": 0.023711628752835723
+    },
+    {
+      "log_gN_centro": -8.14,
+      "N": 928,
+      "vtilde_mediana": 0.597,
+      "ic95_aprox": 0.022519053235442416
+    }
+  ],
+  "nota_ruwe": "Valores exactos ruwe<1.10/1.20/1.40 en notebook Kaggle v5; resumen v2: 1.10 +29.9%, 1.20 +31.1%, 1.40 +32.2% vmax3 antes de controles finales",
+  "nota_lean": "Archivo nuevo; arreglos casimir_desde_zeta/cociente_adimensional pendientes en OrigenIncertidumbreC.lean, no incluidos"
+}

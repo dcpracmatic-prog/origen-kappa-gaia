@@ -1,0 +1,21 @@
+warning: proofwidgets: repository has local changes:
+  /home/hatch/workspace/origen-lean4/.lake/packages/proofwidgets
+/home/hatch/workspace/origen-kappa-gaia/lean/VerificacionOrigenGaia.lean:16:5: warning: Variable name `hOm0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hOm0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'kappa_g_vs_origen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'escala_vtilde_invariante' depends on axioms: [propext, Classical.choice, Quot.sound]
+'transicion_exceso_positivo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'reduccion_1_sobre_E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'orden_candidatas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'kappa_g_positivo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'gobs_rar_mayor_g' depends on axioms: [propext, Classical.choice, Quot.sound]
+'gobs_rar_mayor_asintotica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'forma_origen_mayor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'monotonia_en_a0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'limite_newtoniano' depends on axioms: [propext, Classical.choice, Quot.sound]
+'exceso_definicion' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit:0

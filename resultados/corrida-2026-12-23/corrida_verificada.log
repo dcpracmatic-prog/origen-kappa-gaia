@@ -1,0 +1,52 @@
+franja 0 31595 conteo verificado be9e98ba69a2
+franja 30 33084 conteo verificado 3423a335c7e2
+franja 60 34791 conteo verificado 406bb889ca7d
+franja 90 33554 conteo verificado 1d0095a33f95
+franja 120 32676 conteo verificado b892615a35e9
+franja 150 31644 conteo verificado ef6e1b6caf11
+franja 180 33027 conteo verificado f183b6e5a355
+franja 210 34040 conteo verificado 1b47610f0871
+franja 240 36157 conteo verificado 8ca732add2db
+franja 270 truncada: 32769 esperadas 35659 reintento 0
+franja 270 35659 conteo verificado 8c73aba94ce3
+franja 300 34670 conteo verificado 4c6592aa9f5f
+franja 330 33158 conteo verificado 7a343b75648b
+estrellas 388224 pares 7920
+{
+  "exceso": {
+    "N_ctrl": 4784,
+    "N_test": 651,
+    "base": 0.5959388452008827,
+    "exceso": 0.15968802207474697,
+    "ic95": [
+      0.08772454914265372,
+      0.22927105498194963
+    ]
+  },
+  "fraccion_azar_por_bin": [
+    0.00205761316872428,
+    0.0007163323782234957,
+    0.0,
+    0.00030339805825242716,
+    0.0
+  ],
+  "ajuste": {
+    "newton": {
+      "f_triples": 0.28,
+      "delta_lnL": -81.06355324429751
+    },
+    "origen_omega": {
+      "f_triples": 0.26,
+      "delta_lnL": -18.064391728315968
+    },
+    "kappa_g": {
+      "f_triples": 0.25,
+      "delta_lnL": -4.0575921148993075
+    },
+    "RAR": {
+      "f_triples": 0.245,
+      "delta_lnL": 0.0
+    }
+  }
+}
+recuperacion: {'newton': 'newton', 'origen_omega': 'origen_omega', 'kappa_g': 'kappa_g', 'RAR': 'RAR'}
